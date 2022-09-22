@@ -21,5 +21,22 @@
 
 ![image](https://user-images.githubusercontent.com/69865283/191643358-a5884a8c-5800-4f9a-9b2f-5f3df3632ec7.png)
 
+![image](https://user-images.githubusercontent.com/69865283/191644230-d6af3719-1cb0-4bdb-bd9b-73f9b034eed1.png)
+
+![image](https://user-images.githubusercontent.com/69865283/191644377-c323df8b-a2e9-4719-ba53-6c4cf6121a0b.png)
+
+
+***
+
+
+**Concurrency and Parallelism**
+
+Concurrency is the composition of independently executing processes, while parallelism is the simultaneous execution of (possibly related) computations. 
+
+Concurrency is about dealing with lots of things at once. Parallelism is about doing lots of things at once.
+
+![image](https://user-images.githubusercontent.com/69865283/191647558-084db467-96d3-4365-be50-57701ad662c5.png)
+
+![image](https://user-images.githubusercontent.com/69865283/191648134-56fa81a4-e0d2-4896-8219-1b33528aa21f.png)
 
 
