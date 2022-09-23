@@ -70,6 +70,7 @@ Concurrency is about dealing with lots of things at once. Parallelism is about d
 
 
 
+![image](https://user-images.githubusercontent.com/69865283/191879044-06084101-d6e1-4783-8975-73dd64704835.png)
 
 
 
