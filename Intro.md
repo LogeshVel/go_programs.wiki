@@ -108,6 +108,12 @@ Here the variable x is declared and intialized inside foo() function but it retu
 
 [UTF](http://unicode.org/faq/utf_bom.html)
 
+![image](https://user-images.githubusercontent.com/69865283/191883116-b55f81aa-7bf2-4c12-ab12-999679180d2f.png)
+
+![image](https://user-images.githubusercontent.com/69865283/191883190-8231a9a8-d8af-4d79-ae3c-a746f1898924.png)
+
+
+
 
 
 
