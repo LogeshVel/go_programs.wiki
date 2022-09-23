@@ -112,6 +112,18 @@ Here the variable x is declared and intialized inside foo() function but it retu
 
 ![image](https://user-images.githubusercontent.com/69865283/191883190-8231a9a8-d8af-4d79-ae3c-a746f1898924.png)
 
+![image](https://user-images.githubusercontent.com/69865283/191884604-8f8259c8-1732-4c4d-a83c-8d11685f6ba5.png)
+
+![image](https://user-images.githubusercontent.com/69865283/191884639-5de2b1dc-bd0f-41bb-9ea1-b9185bbc0445.png)
+
+Default Switch. (Tagless) default is boolean type case
+
+![image](https://user-images.githubusercontent.com/69865283/191884705-5fc9dfe3-059b-46f9-883d-9b7f13f7c010.png)
+
+![image](https://user-images.githubusercontent.com/69865283/191884767-474e919e-be10-4d1e-a0e4-23d9cf88ee3b.png)
+
+![image](https://user-images.githubusercontent.com/69865283/191884830-b87e2d17-38e3-40db-a443-7754a0a7b80b.png)
+
 
 
 
