@@ -86,5 +86,7 @@ Concurrency is about dealing with lots of things at once. Parallelism is about d
 ![image](https://user-images.githubusercontent.com/69865283/191880234-53495815-8b1e-412b-a69a-6f723f6b5fd0.png)
 
 
+Here the variable x is declared and intialized inside foo() function but it returns the pointer to that variable so eventhough it is stored in the stack memory this memory is not freed after the function call. 
+![image](https://user-images.githubusercontent.com/69865283/191880675-a1357483-3822-44b2-8d8c-b1527544010c.png)
 
 
