@@ -94,6 +94,20 @@ Here the variable x is declared and intialized inside foo() function but it retu
 
 ![image](https://user-images.githubusercontent.com/69865283/191880962-10d4f182-9240-433d-8e9e-23786dd3a8d9.png)
 
+![image](https://user-images.githubusercontent.com/69865283/191881693-1ab04ee4-1a99-47fe-aa69-b0e3440e5897.png)
+
+![image](https://user-images.githubusercontent.com/69865283/191881857-54bb9787-650a-4cb8-8442-07781bc2f8ef.png)
+
+![image](https://user-images.githubusercontent.com/69865283/191881870-6a724a2b-1cf2-42b6-b9ed-ce62dd3cfd1a.png)
+
+![image](https://user-images.githubusercontent.com/69865283/191882016-4979a230-8a05-4101-94d1-d01913ad1410.png)
+
+![image](https://user-images.githubusercontent.com/69865283/191882168-0355c022-308d-459e-a917-fd7cfdcc0fa6.png)
+
+![image](https://user-images.githubusercontent.com/69865283/191882314-55bf9bb9-e417-471c-821d-95f4fde86f8e.png)
+
+[UTF](http://unicode.org/faq/utf_bom.html)
+
 
 
 
