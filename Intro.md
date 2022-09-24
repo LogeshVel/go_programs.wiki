@@ -125,7 +125,20 @@ Default Switch. (Tagless) default is boolean type case
 ![image](https://user-images.githubusercontent.com/69865283/191884830-b87e2d17-38e3-40db-a443-7754a0a7b80b.png)
 
 
+# Array
 
+![image](https://user-images.githubusercontent.com/69865283/192075206-61c0a36c-5da0-4426-a956-23ddc339cd9a.png)
+
+## Array Literal 
+
+**[5]{1, 2, 3, 4, 5} -  is the array literal**
+
+![image](https://user-images.githubusercontent.com/69865283/192075295-ab71f020-4a5a-4bdf-82c6-7678ab13d4b7.png)
+
+![image](https://user-images.githubusercontent.com/69865283/192075372-dab3366b-8597-49c4-925a-d0f69d3ab061.png)
+
+
+ 
 
 
 
