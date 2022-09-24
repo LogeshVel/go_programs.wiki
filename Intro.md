@@ -137,6 +137,27 @@ Default Switch. (Tagless) default is boolean type case
 
 ![image](https://user-images.githubusercontent.com/69865283/192075372-dab3366b-8597-49c4-925a-d0f69d3ab061.png)
 
+# Slices
+
+**_Uses backing array_**
+
+![image](https://user-images.githubusercontent.com/69865283/192075502-f2950dc7-f4c3-4cdc-ab83-5f1acd9bbd08.png)
+
+![image](https://user-images.githubusercontent.com/69865283/192075571-aa2f2034-d732-4f1f-8962-b55be86655c3.png)
+
+
+![image](https://user-images.githubusercontent.com/69865283/192075595-e537e6fa-dcb7-4e41-8429-34730f61fafd.png)
+
+## Slice Literal
+
+![image](https://user-images.githubusercontent.com/69865283/192075686-79981776-87d9-414d-b07d-ce5bb1645fb9.png)
+
+
+
+
+
+
+
 
  
 
