@@ -152,6 +152,12 @@ Default Switch. (Tagless) default is boolean type case
 
 ![image](https://user-images.githubusercontent.com/69865283/192075686-79981776-87d9-414d-b07d-ce5bb1645fb9.png)
 
+![image](https://user-images.githubusercontent.com/69865283/192075846-8f13e096-ec5f-44ed-9577-f8ce7ffe2241.png)
+
+
+# make
+
+![image](https://user-images.githubusercontent.com/69865283/192075781-48f95e32-1c43-40a4-ac8d-fa003e7c4299.png)
 
 
 
