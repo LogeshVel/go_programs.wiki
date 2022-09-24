@@ -170,6 +170,16 @@ Default Switch. (Tagless) default is boolean type case
 
 ![image](https://user-images.githubusercontent.com/69865283/192076504-7ec42a7e-2461-41a0-a7ad-9c1cd5c64199.png)
 
+# Maps
+
+![image](https://user-images.githubusercontent.com/69865283/192076565-7445211b-c3ad-4c5d-ba17-aa7792814a2a.png)
+
+![image](https://user-images.githubusercontent.com/69865283/192076587-f71cff9a-14af-47a2-bd40-973ceee27c78.png)
+
+![image](https://user-images.githubusercontent.com/69865283/192076627-1b0ef537-c3ae-4e64-acd7-1bd29fc8d170.png)
+
+![image](https://user-images.githubusercontent.com/69865283/192076643-2e65569f-1008-4870-9815-0ede5f0db603.png)
+
 
 
 
