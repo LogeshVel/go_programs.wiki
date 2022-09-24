@@ -160,7 +160,15 @@ Default Switch. (Tagless) default is boolean type case
 ![image](https://user-images.githubusercontent.com/69865283/192075781-48f95e32-1c43-40a4-ac8d-fa003e7c4299.png)
 
 
+# Hash Table
 
+![image](https://user-images.githubusercontent.com/69865283/192075949-3a6e0dde-da6a-4e29-b9d5-40834dc36619.png)
+
+![image](https://user-images.githubusercontent.com/69865283/192075958-45f24c50-6081-47f4-89ea-a00d93a27471.png)
+
+![image](https://user-images.githubusercontent.com/69865283/192076466-f2a030cd-6f56-4b8d-9801-f17706249402.png)
+
+![image](https://user-images.githubusercontent.com/69865283/192076504-7ec42a7e-2461-41a0-a7ad-9c1cd5c64199.png)
 
 
 
