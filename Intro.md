@@ -148,6 +148,9 @@ Default Switch. (Tagless) default is boolean type case
 
 ![image](https://user-images.githubusercontent.com/69865283/192075595-e537e6fa-dcb7-4e41-8429-34730f61fafd.png)
 
+![image](https://user-images.githubusercontent.com/69865283/192127109-4bbd8613-c85d-458e-a116-271440701bff.png)
+
+
 ## Slice Literal
 
 ![image](https://user-images.githubusercontent.com/69865283/192075686-79981776-87d9-414d-b07d-ce5bb1645fb9.png)
@@ -202,6 +205,13 @@ Default Switch. (Tagless) default is boolean type case
 
 ![image](https://user-images.githubusercontent.com/69865283/192125545-53be38c9-4069-49cc-a7ec-0ccaadbcbb47.png)
 
+
+![image](https://user-images.githubusercontent.com/69865283/192125586-6dbaad2a-d931-4036-8d33-7c10bb4b668e.png)
+
+
+![image](https://user-images.githubusercontent.com/69865283/192125608-eb131c71-7b6e-4623-a986-e25d292b3430.png)
+
+![image](https://user-images.githubusercontent.com/69865283/192125693-7bd03028-a022-46ac-852b-3640deba5218.png)
 
 
 
