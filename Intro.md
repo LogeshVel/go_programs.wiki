@@ -194,6 +194,15 @@ Default Switch. (Tagless) default is boolean type case
 ![image](https://user-images.githubusercontent.com/69865283/192076737-39f9c707-d4aa-47ba-9b11-5186d6f88e9d.png)
 
 
+# Files
+
+![image](https://user-images.githubusercontent.com/69865283/192125498-f19c86f0-cd37-485c-977c-0923ef14da4a.png)
+
+![image](https://user-images.githubusercontent.com/69865283/192125525-72d8597f-c7b4-4de1-8d4f-cb6abcdf0bf3.png)
+
+![image](https://user-images.githubusercontent.com/69865283/192125545-53be38c9-4069-49cc-a7ec-0ccaadbcbb47.png)
+
+
 
 
  
