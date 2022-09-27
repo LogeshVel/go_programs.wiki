@@ -22,6 +22,17 @@
 
 ![image](https://user-images.githubusercontent.com/69865283/192412558-d58f18bd-b044-46e6-9466-2ed067b91fde.png)
 
+![image](https://user-images.githubusercontent.com/69865283/192412700-5d2bb881-0e7b-4316-a627-50d018948862.png)
+
+![image](https://user-images.githubusercontent.com/69865283/192412946-5b70d07a-ae08-48a4-9a36-4d21e8d8e725.png)
+
+![image](https://user-images.githubusercontent.com/69865283/192413167-cb351edc-29be-4c3b-b2b3-1765a6a16445.png)
+
+**_Since Slice is already a pointer to an array. SO just passing the value of slice we could change the original values of the slice._**
+
+For, Slice and Map we can alter the values just by passing the values. For Slice and map there is no need to pass by reference.
+
+
 
 
 
