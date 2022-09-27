@@ -33,6 +33,7 @@
 For, Slice and Map we can alter the values just by passing the values. For Slice and map there is no need to pass by reference.
 
 
+![image](https://user-images.githubusercontent.com/69865283/192416471-3487e614-7745-4971-84f6-dfffd3e802f6.png)
 
 
 
