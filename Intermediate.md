@@ -66,3 +66,28 @@ For, Slice and Map we can alter the values just by passing the values. For Slice
 
 **Here we have i initial value as 0 that have been used in the return function. So Go keeps that value. so whenever the returned fucntion is called that value is incremented. In the print statement we could see that the used print so no new line character.**
 
+
+# Object Orientation
+
+## Classes and Objects
+
+Golang is an object orientation language. Maybe it doesn't have the class but it achieves the OOPS in a different way.
+
+![image](https://user-images.githubusercontent.com/69865283/192676141-0f183aad-6f0d-42fb-9ccf-d595a3c7f2e1.png)
+
+![image](https://user-images.githubusercontent.com/69865283/192676192-c373cde6-8261-450c-975f-bda35d218643.png)
+
+![image](https://user-images.githubusercontent.com/69865283/192676286-da715acb-2ad3-477e-825d-92a48695ec74.png)
+
+## Encapsulation
+
+![image](https://user-images.githubusercontent.com/69865283/192676441-5c455c59-ac58-4961-a70d-178f8aa1f3fd.png)
+
+
+
+
+
+
+
+
+
