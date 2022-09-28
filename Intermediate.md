@@ -51,7 +51,16 @@ For, Slice and Map we can alter the values just by passing the values. For Slice
 
 ![image](https://user-images.githubusercontent.com/69865283/192671995-c08cd407-5d5e-4f47-bdf7-7a05df90866a.png)
 
+![image](https://user-images.githubusercontent.com/69865283/192672276-4985d819-ec30-444a-84ed-1451c7b76bcf.png)
 
+
+![image](https://user-images.githubusercontent.com/69865283/192672923-f5abe634-a378-4a6f-82f6-3d1fdba39546.png)
+
+![image](https://user-images.githubusercontent.com/69865283/192673122-f893b204-1e89-4a79-afd8-3d0619d1f340.png)
+
+![image](https://user-images.githubusercontent.com/69865283/192673282-e3f2163c-e5f3-4656-a7c9-16c4ee6b222d.png)
+
+![image](https://user-images.githubusercontent.com/69865283/192673549-d63ad223-aa51-48e2-8d55-524740700337.png)
 
 
 
