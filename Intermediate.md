@@ -94,6 +94,9 @@ Go has no class
 
 **We cannot use the built in types as the receiver types.**
 
+![image](https://user-images.githubusercontent.com/69865283/192678393-fc38dcc1-de13-4111-90ed-823e07134b78.png)
+
+![image](https://user-images.githubusercontent.com/69865283/192678302-2f1e27ec-71ec-47ba-afa7-0c13d46bc08e.png)
 
 
 
