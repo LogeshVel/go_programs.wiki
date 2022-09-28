@@ -85,6 +85,14 @@ Golang is an object orientation language. Maybe it doesn't have the class but it
 
 
 
+***
+Go has no class
+
+![image](https://user-images.githubusercontent.com/69865283/192676797-2a9eb8f1-64de-440f-a6ea-4ac6871c8059.png)
+
+![image](https://user-images.githubusercontent.com/69865283/192676946-07fd3704-60f2-4ac3-aeb7-58e575aaa6db.png)
+
+**We cannot use the built in types as the receiver types.**
 
 
 
