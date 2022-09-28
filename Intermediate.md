@@ -36,5 +36,17 @@ For, Slice and Map we can alter the values just by passing the values. For Slice
 ![image](https://user-images.githubusercontent.com/69865283/192416471-3487e614-7745-4971-84f6-dfffd3e802f6.png)
 
 
+***
+**_Function as variables, arguments..._**
+
+![image](https://user-images.githubusercontent.com/69865283/192671043-529da342-7c58-44e2-85fd-a443309856fd.png)
+
+![image](https://user-images.githubusercontent.com/69865283/192671313-3ad8c510-6620-4a81-aa4d-9adcd0c78881.png)
 
 
+
+
+
+
+
+****
