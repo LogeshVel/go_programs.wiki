@@ -62,5 +62,7 @@ For, Slice and Map we can alter the values just by passing the values. For Slice
 
 ![image](https://user-images.githubusercontent.com/69865283/192673549-d63ad223-aa51-48e2-8d55-524740700337.png)
 
+![image](https://user-images.githubusercontent.com/69865283/192674800-9eb18b67-0701-4faa-a27e-9f975bb79625.png)
 
+**Here we have i initial value as 0 that have been used in the return function. So Go keeps that value. so whenever the returned fucntion is called that value is incremented. In the print statement we could see that the used print so no new line character.**
 
