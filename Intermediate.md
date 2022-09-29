@@ -156,6 +156,20 @@ If the receiver type in the method is not a pointer then the entire value is cop
 ![image](https://user-images.githubusercontent.com/69865283/192923614-72f8397b-27dd-4d71-95e0-0fd8a70f47f6.png)
 
 
+# Interfaces
+
+![image](https://user-images.githubusercontent.com/69865283/192924322-01f727cf-ff12-402a-8acd-10ab90ee3817.png)
+
+![image](https://user-images.githubusercontent.com/69865283/192924576-b3ccd711-0d00-4e0b-b918-9d8fd51b5234.png)
+
+
+![image](https://user-images.githubusercontent.com/69865283/192924910-e02f0848-21bb-4cb6-aaff-fb38b2de9ab3.png)
+
+![image](https://user-images.githubusercontent.com/69865283/192925021-6357a377-3b4a-4ab2-b94c-b12fdf7d194a.png)
+
+
+
+
 
 
 
