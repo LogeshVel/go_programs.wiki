@@ -211,4 +211,10 @@ We can use Type switch for type asserting and perform some operations.
 ![image](https://user-images.githubusercontent.com/69865283/192929204-b36d04db-5b0d-4e0c-8dab-f12608503cc2.png)
 
 
+# Error Interface
+
+![image](https://user-images.githubusercontent.com/69865283/192929509-d9d79369-f7d5-40b7-af5d-d41676765263.png)
+
+![image](https://user-images.githubusercontent.com/69865283/192929629-5ab7c243-3a10-4ed9-9670-f74c0ecee549.png)
+
 
