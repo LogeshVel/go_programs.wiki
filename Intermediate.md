@@ -200,5 +200,15 @@ If the receiver type in the method is not a pointer then the entire value is cop
 ![image](https://user-images.githubusercontent.com/69865283/192928737-9b343607-2a8a-42a8-81bc-37874fc3337f.png)
 
 
+# Type Switch
+
+A type switch compares types rather than values.
+
+While working with the empty interface, the type of empty interface may change at the run time. As we know empty interface can hold value of any type. So, before performing any operation with the empty interface we need to type assert it.
+
+We can use Type switch for type asserting and perform some operations.
+
+![image](https://user-images.githubusercontent.com/69865283/192929204-b36d04db-5b0d-4e0c-8dab-f12608503cc2.png)
+
 
 
