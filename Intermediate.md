@@ -195,6 +195,9 @@ If the receiver type in the method is not a pointer then the entire value is cop
 ![image](https://user-images.githubusercontent.com/69865283/192927996-c389bb5e-6b82-41d9-ac0e-265c6cf58153.png)
 
 
+# Type Assertion
+
+![image](https://user-images.githubusercontent.com/69865283/192928737-9b343607-2a8a-42a8-81bc-37874fc3337f.png)
 
 
 
