@@ -98,6 +98,25 @@ Go has no class
 
 ![image](https://user-images.githubusercontent.com/69865283/192678302-2f1e27ec-71ec-47ba-afa7-0c13d46bc08e.png)
 
+## Structs
+
+![image](https://user-images.githubusercontent.com/69865283/192919182-fd8ef68a-584a-4769-b903-2d07f546f23b.png)
+
+![image](https://user-images.githubusercontent.com/69865283/192919233-6abd7167-6a1d-462d-b177-2657e68b5c4e.png)
+
+![image](https://user-images.githubusercontent.com/69865283/192919587-b8874888-63d6-423d-b007-00a2558c2d3a.png)
+
+
+![image](https://user-images.githubusercontent.com/69865283/192919754-e60f3693-a66f-41df-a8d4-afc040d37a26.png)
+
+![image](https://user-images.githubusercontent.com/69865283/192919877-d0d4e416-c2cb-4914-ae32-5e6ad23771ba.png)
+
+
+![image](https://user-images.githubusercontent.com/69865283/192920069-f51342a0-c46d-49a9-bd80-dec665c8645c.png)
+
+
+
+
 
 
 
