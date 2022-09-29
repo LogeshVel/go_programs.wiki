@@ -137,6 +137,13 @@ If the receiver type in the method is not a pointer then the entire value is cop
 ![image](https://user-images.githubusercontent.com/69865283/192921606-dfd8a0b6-52e8-4ae7-b38b-c94194c4b8e4.png)
 
 
+![image](https://user-images.githubusercontent.com/69865283/192922240-1a208629-1f47-418d-8890-6233a7570e34.png)
+
+**But we could make the method with the receiver type as that struct so that the method is associated with that struct.**
+
+![image](https://user-images.githubusercontent.com/69865283/192922340-a3f8dd76-406c-4d36-a17f-08843e2974be.png)
+
+![image](https://user-images.githubusercontent.com/69865283/192922372-bc788295-0a8e-4595-9f72-9cbaec80f4c2.png)
 
 
 
