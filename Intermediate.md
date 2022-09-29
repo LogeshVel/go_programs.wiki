@@ -115,6 +115,15 @@ Go has no class
 ![image](https://user-images.githubusercontent.com/69865283/192920069-f51342a0-c46d-49a9-bd80-dec665c8645c.png)
 
 
+***
+
+If the receiver type in the method is not a pointer then the entire value is copied in the method call.
+
+![image](https://user-images.githubusercontent.com/69865283/192920442-5fc81ba9-ccab-4b80-8140-0165906f012e.png)
+
+## Pointer Receivers
+
+![image](https://user-images.githubusercontent.com/69865283/192920696-168a6e90-1cba-4ea1-919d-03561491cf05.png)
 
 
 
