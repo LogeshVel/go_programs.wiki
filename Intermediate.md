@@ -181,8 +181,14 @@ If the receiver type in the method is not a pointer then the entire value is cop
 
 ![image](https://user-images.githubusercontent.com/69865283/192926276-bef05543-90cb-4817-bc5b-04d99c6c790d.png)
 
+
+## Nil dynamic value
+
 ![image](https://user-images.githubusercontent.com/69865283/192926496-e215f3ae-78cc-4d67-b455-95f87a6f3895.png)
 
+## Nil dynamic type
+
+![image](https://user-images.githubusercontent.com/69865283/192927052-6869083c-f1d4-40db-b84f-bcf4197b23eb.png)
 
 
 
