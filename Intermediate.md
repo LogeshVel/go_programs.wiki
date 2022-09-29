@@ -145,6 +145,17 @@ If the receiver type in the method is not a pointer then the entire value is cop
 
 ![image](https://user-images.githubusercontent.com/69865283/192922372-bc788295-0a8e-4595-9f72-9cbaec80f4c2.png)
 
+# Polymorphsim
+
+![image](https://user-images.githubusercontent.com/69865283/192922755-6179c411-b68b-4c38-b9b2-3770cfcdb570.png)
+
+# No inheritance in Golang
+
+![image](https://user-images.githubusercontent.com/69865283/192923312-023489c8-2218-4a5a-83a4-873e04bbc004.png)
+
+![image](https://user-images.githubusercontent.com/69865283/192923614-72f8397b-27dd-4d71-95e0-0fd8a70f47f6.png)
+
+
 
 
 
