@@ -125,6 +125,18 @@ If the receiver type in the method is not a pointer then the entire value is cop
 
 ![image](https://user-images.githubusercontent.com/69865283/192920696-168a6e90-1cba-4ea1-919d-03561491cf05.png)
 
+## no dereference is needed
+
+![image](https://user-images.githubusercontent.com/69865283/192921343-19c7bac6-ece7-4f3c-bc4a-65613e708f58.png)
+
+## no reference is needed
+
+![image](https://user-images.githubusercontent.com/69865283/192921522-ef7e0e7e-8ab5-47f1-aae1-77e3c720fb4b.png)
+
+
+![image](https://user-images.githubusercontent.com/69865283/192921606-dfd8a0b6-52e8-4ae7-b38b-c94194c4b8e4.png)
+
+
 
 
 
