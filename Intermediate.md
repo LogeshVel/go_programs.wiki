@@ -190,6 +190,10 @@ If the receiver type in the method is not a pointer then the entire value is cop
 
 ![image](https://user-images.githubusercontent.com/69865283/192927052-6869083c-f1d4-40db-b84f-bcf4197b23eb.png)
 
+# Empty Interface
+
+![image](https://user-images.githubusercontent.com/69865283/192927996-c389bb5e-6b82-41d9-ac0e-265c6cf58153.png)
+
 
 
 
