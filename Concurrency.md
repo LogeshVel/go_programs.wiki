@@ -61,7 +61,8 @@ Not all tasks can be parallelized
 
 # Race Condition
 
-**Simply, when multiple threads tries to access a resource at the same time the race condition occurs**
+**Simply, when multiple threads tries to access a resource at the same time the race condition occurs. Technically not same time since Concurrent executes one at a time, race condition occurs when one thread works with one data and before completing that work with that data the next thread started (context switching happened) and the new thread tries to modify/work with that data, again context switch happens now the old task continues its work but the shared data is altered/modified. This condition is race condition**
+
 
 ![image](https://user-images.githubusercontent.com/69865283/193295946-be3628ba-12f1-4e01-b4b6-ed8908e0b207.png)
 
