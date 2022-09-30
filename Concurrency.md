@@ -67,6 +67,14 @@ Not all tasks can be parallelized
 ![image](https://user-images.githubusercontent.com/69865283/193295946-be3628ba-12f1-4e01-b4b6-ed8908e0b207.png)
 
 
+![image](https://user-images.githubusercontent.com/69865283/193306418-7564e37b-963a-42c8-b98f-866f9c58ab23.png)
+
+![image](https://user-images.githubusercontent.com/69865283/193306458-3cb41967-fc9f-49c9-8ddf-77617d7a2984.png)
+
+![image](https://user-images.githubusercontent.com/69865283/193306495-0f935296-e66b-4a8e-884b-bc8ce03d7865.png)
+
+![image](https://user-images.githubusercontent.com/69865283/193306544-c5433f74-328a-4a2e-a044-b2815a3e4bf0.png)
+
 
 
 
