@@ -50,3 +50,27 @@ Not all tasks can be parallelized
 
 ![image](https://user-images.githubusercontent.com/69865283/193293204-286f4de3-4631-4093-9318-6d614b10479b.png)
 
+
+# Interleaving
+
+**Leaving the execution of one task and jumps to execute next task.** We never know at which point(instruction) the switch happens.
+
+![image](https://user-images.githubusercontent.com/69865283/193294693-f2855803-4588-4912-9f9f-b19876d1f312.png)
+
+![image](https://user-images.githubusercontent.com/69865283/193295097-62aabff2-5948-4abc-a033-2c84798d99b6.png)
+
+# Race Condition
+
+**Simply, when multiple threads tries to access a resource at the same time the race condition occurs**
+
+![image](https://user-images.githubusercontent.com/69865283/193295946-be3628ba-12f1-4e01-b4b6-ed8908e0b207.png)
+
+
+
+
+
+
+
+
+
+
