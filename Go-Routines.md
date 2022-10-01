@@ -10,3 +10,10 @@
 
 # Synchronization
 
+![image](https://user-images.githubusercontent.com/69865283/193396567-03f59c13-dd04-4de4-9728-154c7f88639e.png)
+
+![image](https://user-images.githubusercontent.com/69865283/193396612-5be8a7b9-8a0e-4251-9616-4a57df0ba66e.png)
+
+![image](https://user-images.githubusercontent.com/69865283/193396656-a1e6a1d8-ebd6-42be-9a85-2c5327f7c1e5.png)
+
+
