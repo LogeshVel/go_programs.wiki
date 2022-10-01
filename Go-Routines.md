@@ -16,4 +16,26 @@
 
 ![image](https://user-images.githubusercontent.com/69865283/193396656-a1e6a1d8-ebd6-42be-9a85-2c5327f7c1e5.png)
 
+# Goroutine Communication
+
+![image](https://user-images.githubusercontent.com/69865283/193398854-f0514429-6b31-4cfd-baa0-55575d7912e4.png)
+
+# Channels
+
+![image](https://user-images.githubusercontent.com/69865283/193398901-568a1fa5-c1cb-43b1-b91d-f26e2e8e5f09.png)
+
+![image](https://user-images.githubusercontent.com/69865283/193398997-319ca1f8-d691-4d01-a9b2-ee2cab1808d5.png)
+
+![image](https://user-images.githubusercontent.com/69865283/193399095-a006fca7-33b6-4e93-a9cb-734709da5bbf.png)
+
+![image](https://user-images.githubusercontent.com/69865283/193399153-91daecb1-fe7d-43bd-a91b-f8ce1e54afec.png)
+
+## Buffered channel
+
+![image](https://user-images.githubusercontent.com/69865283/193399660-5238c839-0917-4190-8a63-8fafab00fd2f.png)
+
+
+
+
+
 
