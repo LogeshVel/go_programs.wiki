@@ -8,7 +8,7 @@
 
 ![image](https://user-images.githubusercontent.com/69865283/193395000-5ac85ef1-2b13-4664-9adb-e9811539abd7.png)
 
-# Synchronization
+# Synchronization (WaitGroup)
 
 ![image](https://user-images.githubusercontent.com/69865283/193396567-03f59c13-dd04-4de4-9728-154c7f88639e.png)
 
