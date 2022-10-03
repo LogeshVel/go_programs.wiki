@@ -1,9 +1,7 @@
 
 **[Official GO Tour](https://go.dev/tour/list)**
 
-Awsome place to learn in online:
-
-[Go by Example](https://gobyexample.com/)
+Awsome place to learn in online: [Go by Example](https://gobyexample.com/)
 
 ***
 
