@@ -35,6 +35,12 @@
 ![image](https://user-images.githubusercontent.com/69865283/193399660-5238c839-0917-4190-8a63-8fafab00fd2f.png)
 
 
+![image](https://user-images.githubusercontent.com/69865283/193493547-8dd926c5-2d5d-48f7-baef-f3a3dc1d7659.png)
+
+![image](https://user-images.githubusercontent.com/69865283/193493641-c8aacd3a-bd50-454d-82d3-428ee302c29a.png)
+
+![image](https://user-images.githubusercontent.com/69865283/193493696-927b89c5-5542-41eb-9a70-e60a186f4747.png)
+
 
 
 
