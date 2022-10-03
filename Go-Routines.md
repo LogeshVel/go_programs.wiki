@@ -41,6 +41,17 @@
 
 ![image](https://user-images.githubusercontent.com/69865283/193493696-927b89c5-5542-41eb-9a70-e60a186f4747.png)
 
+## Iterating through channel
+
+![image](https://user-images.githubusercontent.com/69865283/193610552-6e539359-c35a-4afa-b77d-c50f3381d577.png)
+
+![image](https://user-images.githubusercontent.com/69865283/193610964-27c04bea-2809-46ba-8c44-6c1a1b95596f.png)
+
+# Select statement
+
+![image](https://user-images.githubusercontent.com/69865283/193611482-3f6a902c-e4f4-4d81-b8f7-a121acc9474a.png)
+
+![image](https://user-images.githubusercontent.com/69865283/193611326-8417be1c-ecbc-4205-ac17-72a94c4c5241.png)
 
 
 
