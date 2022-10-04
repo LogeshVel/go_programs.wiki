@@ -63,3 +63,21 @@
 ![image](https://user-images.githubusercontent.com/69865283/193613234-4a7a0ebc-f942-4a69-9232-b7714cbcaf6f.png)
 
 
+# sharing resources
+
+![image](https://user-images.githubusercontent.com/69865283/193720173-c5a84e98-034c-4842-a2c5-0064a92bbcaa.png)
+
+![image](https://user-images.githubusercontent.com/69865283/193720716-231892dd-5402-438f-b4cf-5a35295190f0.png)
+
+![image](https://user-images.githubusercontent.com/69865283/193720754-72b44db8-61a1-48ed-963f-9a2f07da0d7a.png)
+
+**Interleaving happens at the machine code instructions. Since a simple source code instruction has many machine code instructions**
+
+![image](https://user-images.githubusercontent.com/69865283/193720832-5a76ea66-b064-44e8-bbe7-480a255caf44.png)
+
+![image](https://user-images.githubusercontent.com/69865283/193721009-c7fc54d5-b88e-4bc0-8d11-e1eb8406de76.png)
+
+
+
+
+
