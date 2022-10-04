@@ -88,6 +88,38 @@
 
 ![image](https://user-images.githubusercontent.com/69865283/193722288-9cb16fe3-2da6-40c9-9065-7fc6f0c9b099.png)
 
+# Once Synchronization
+
+![image](https://user-images.githubusercontent.com/69865283/193722726-9b023f2f-ec42-4a2c-8fb0-34df91d2acea.png)
+
+## Sync.Once
+
+![image](https://user-images.githubusercontent.com/69865283/193722897-39f92b8d-8df4-4513-ac2a-c57d7bb64da7.png)
+
+![image](https://user-images.githubusercontent.com/69865283/193723072-90bb9d1e-c35a-487f-a348-1cd44c73e84b.png)
+
+![image](https://user-images.githubusercontent.com/69865283/193723222-fab19679-4ebc-4225-a85f-84f4dec29dec.png)
+
+*Note: Ignore the capitalization typo in the next slide
+
+![image](https://user-images.githubusercontent.com/69865283/193723308-f19e5335-c850-4d19-8ce8-8bbc0157306d.png)
+
+
+# Deadlock
+
+![image](https://user-images.githubusercontent.com/69865283/193723616-cdb47ed1-4444-44e6-91cb-d4f38ba9204d.png)
+
+![image](https://user-images.githubusercontent.com/69865283/193723644-0a86b001-29b2-4f9b-b78b-2b790b2c6f0c.png)
+
+![image](https://user-images.githubusercontent.com/69865283/193723809-4204badf-65a1-4898-9ec5-b57b6a88e81a.png)
+
+
+![image](https://user-images.githubusercontent.com/69865283/193723882-9bbae170-0b5a-469c-86c8-3a7940cf536b.png)
+
+![image](https://user-images.githubusercontent.com/69865283/193724118-03d22efb-a701-45fb-8f8e-129b3d38cfa5.png)
+
+
+![image](https://user-images.githubusercontent.com/69865283/193724644-ba9b7ece-e3d7-4d63-8d8a-28cb7818a53f.png)
 
 
 
