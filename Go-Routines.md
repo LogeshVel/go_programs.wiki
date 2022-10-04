@@ -121,6 +121,21 @@
 
 ![image](https://user-images.githubusercontent.com/69865283/193724644-ba9b7ece-e3d7-4d63-8d8a-28cb7818a53f.png)
 
+# Quiz
+
+![image](https://user-images.githubusercontent.com/69865283/193725992-6b785048-cde3-4097-8ef9-266073580ea3.png)
+
+![image](https://user-images.githubusercontent.com/69865283/193726017-35a2f8d8-733a-46ae-86e0-b29d93865a7b.png)
+
+![image](https://user-images.githubusercontent.com/69865283/193726035-554e2c55-7142-4e0c-bbd6-a85d7cfb965f.png)
+
+![image](https://user-images.githubusercontent.com/69865283/193726056-abef7cc5-679a-4119-8fe2-3b5c239a961d.png)
+
+**deadlock cannot always be detected by the Golang runtime. The First level of dead locks can be detected by the runtime. but the subset of deadlocks cannot be detected. Subset means a go routine calls another go routine and that go routine depends on another go routine made some daedlock in the second hierarchy level**
+
+![image](https://user-images.githubusercontent.com/69865283/193726070-02419409-3b7c-4b52-946d-1bcf2ad66760.png)
+
+
 
 
 
