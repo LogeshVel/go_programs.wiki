@@ -8,7 +8,7 @@
 
 ![image](https://user-images.githubusercontent.com/69865283/193395000-5ac85ef1-2b13-4664-9adb-e9811539abd7.png)
 
-# Synchronization (WaitGroup)
+# Synchronization - WaitGroup
 
 ![image](https://user-images.githubusercontent.com/69865283/193396567-03f59c13-dd04-4de4-9728-154c7f88639e.png)
 
@@ -76,6 +76,17 @@
 ![image](https://user-images.githubusercontent.com/69865283/193720832-5a76ea66-b064-44e8-bbe7-480a255caf44.png)
 
 ![image](https://user-images.githubusercontent.com/69865283/193721009-c7fc54d5-b88e-4bc0-8d11-e1eb8406de76.png)
+
+
+# Mutex
+
+![image](https://user-images.githubusercontent.com/69865283/193721356-a388a429-ac1c-4c5b-8e2e-5bcad73f6677.png)
+
+![image](https://user-images.githubusercontent.com/69865283/193721907-076c7e67-9381-4991-b3cf-f96b271f15c0.png)
+
+![image](https://user-images.githubusercontent.com/69865283/193722209-5110be16-b812-4ed3-8707-d0fdf35413b5.png)
+
+![image](https://user-images.githubusercontent.com/69865283/193722288-9cb16fe3-2da6-40c9-9065-7fc6f0c9b099.png)
 
 
 
